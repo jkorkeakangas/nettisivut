@@ -692,4 +692,17 @@ RESPONSIIVISUUS PUHELIN
         gap: 20px;
         font-size: 18px;
     }
+    
+    .hinnasto {
+        table-layout: fixed;
+        width: 100%;
+    }
+
+    .hinnasto th {
+        font-size: 18px;
+    }
+    .hinnasto td {
+        padding: 4px;
+        font-size: 12px;
+    }
 }
