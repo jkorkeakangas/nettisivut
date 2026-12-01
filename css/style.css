@@ -395,6 +395,7 @@ TAULUKKO
 .hinnasto tr:nth-child(even) {
     background-color: rgba(247, 160, 30, 0.15);
 }
+
 /*-------------------------------------------------------------------------------------------------
 TILAUSLOMAKE
 --------------------------------------------------------------------------------------------------*/
@@ -466,7 +467,7 @@ TILAUSLOMAKE
     font-size: 16px;
 }
 
-.tilauslomake input:not(:placeholder-shown):invalid + .virhe {
+.tilauslomake input:not(:placeholder-shown):invalid+.virhe {
     display: block;
 }
 
@@ -575,4 +576,120 @@ SOME LOGOT
 .some-linkit a:hover {
     color: #f7a01e;
     transition: color 0.3s;
+}
+
+/*-------------------------------------------------------------------------------------------------
+RESPONSIIVISUUS TABLETTI
+--------------------------------------------------------------------------------------------------*/
+
+@media (max-width: 900px) {
+
+    header {
+        height: 400px;
+    }
+
+    #logo {
+        font-size: 90px;
+    }
+
+    h1 {
+        font-size: 48px;
+    }
+
+    h2 {
+        font-size: 38px;
+    }
+
+    p {
+        font-size: 20px;
+    }
+
+    #esittelyteksti {
+        font-size: 22px;
+    }
+
+    .esittely {
+        padding: 40px;
+    }
+
+    .infoalue {
+        grid-template-columns: 1fr;
+    }
+
+    .tuoteruudukko {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    nav ul {
+        gap: 40px;
+        font-size: 22px;
+    }
+
+    .karuselli {
+        max-width: 100%;
+    }
+
+    .karuselli-item img {
+        height: 350px;
+    }
+
+    .hinnasto {
+        font-size: 18px;
+    }
+
+    footer {
+        flex-wrap: wrap;
+    }
+
+    .kartta iframe {
+        max-width: 250px;
+    }
+}
+
+/*-------------------------------------------------------------------------------------------------
+RESPONSIIVISUUS PUHELIN
+--------------------------------------------------------------------------------------------------*/
+
+@media (max-width: 600px) {
+
+    header {
+        height: 250px;
+    }
+
+    #logo {
+        font-size: 60px;
+    }
+
+    h1 {
+        font-size: 36px;
+    }
+
+    p {
+        font-size: 18px;
+    }
+
+    .esittely {
+        padding: 20px;
+    }
+
+    #esittelyteksti {
+        font-size: 18px;
+    }
+
+    .infoalue {
+        grid-template-columns: 1fr;
+    }
+
+    .tuoteruudukko {
+        grid-template-columns: 1fr;
+    }
+
+    footer {
+        flex-direction: column;
+    }
+
+    nav ul {
+        gap: 20px;
+        font-size: 18px;
+    }
 }
